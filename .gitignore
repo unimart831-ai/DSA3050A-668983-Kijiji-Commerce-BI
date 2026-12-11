@@ -1,0 +1,23 @@
+# Temporary Power BI & cache files
+*.pbix.tmp
+*.pbit
+~$*
+.pbi/localSettings.json
+.pbi/cache.abf
+
+# OS & editor caches
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Credentials & local secrets
+.env
+*.key
+*.pem
+*.pfx
+credentials.*
+secrets.*
